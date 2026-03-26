@@ -1,0 +1,300 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Allan Anto A - Fresher Software Developer Portfolio" />
+  <title>ALLAN ANTO A | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress-bar" id="scrollProgress"></div>
+  <div class="background-wrap" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a class="brand" href="#home">ALLAN ANTO A</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+        <p class="eyebrow">Chennai, India</p>
+        <h1>ALLAN ANTO A</h1>
+        <h2><span id="typingText"></span></h2>
+        <p>
+          Fresher software developer focused on writing practical, clean solutions using
+          Python, Java, SQL, and modern web technologies.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          <a href="assets/my-resume.jpeg" class="btn btn-outline" download="ALLAN_ANTO_A_RESUME.jpeg">
+            <i class="fa-solid fa-download"></i> Resume
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-card" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="150">
+        <img src="assets/my-pic.jpeg" alt="Portrait of ALLAN ANTO A" id="profileImage" />
+        <div class="avatar-fallback" id="avatarFallback">AA</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-title" data-aos="fade-up">
+        <h3>About Me</h3>
+        <p>Professional profile in a quick snapshot.</p>
+      </div>
+      <div class="about-grid">
+        <article class="glass-card" data-aos="fade-up" data-aos-delay="50">
+          <i class="fa-solid fa-user-tie"></i>
+          <h4>Professional Summary</h4>
+          <p>
+            Detail-oriented and motivated fresher with knowledge in Python, Java, SQL, and Web
+            Development. Completed internship as a Python Developer and built a project focused
+            on agricultural equipment rental.
+          </p>
+        </article>
+        <article class="glass-card" data-aos="fade-up" data-aos-delay="150">
+          <i class="fa-solid fa-lightbulb"></i>
+          <h4>Mindset</h4>
+          <p>
+            Highly motivated and result-driven, with a strong interest in learning modern tools,
+            writing maintainable code, and contributing effectively in team environments.
+          </p>
+        </article>
+        <article class="glass-card" data-aos="fade-up" data-aos-delay="250">
+          <i class="fa-solid fa-code"></i>
+          <h4>Focus Areas</h4>
+          <p>
+            Entry-level roles in software and web development where I can apply fundamentals,
+            improve through real projects, and deliver reliable solutions.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-title" data-aos="fade-up">
+        <h3>Skills</h3>
+        <p>Core technical and productivity skills.</p>
+      </div>
+      <div class="skills-wrap" data-aos="fade-up" data-aos-delay="100">
+        <div class="skill-item"><span>Python</span><div class="bar"><div class="fill" style="--value: 88%"></div></div></div>
+        <div class="skill-item"><span>Java</span><div class="bar"><div class="fill" style="--value: 78%"></div></div></div>
+        <div class="skill-item"><span>SQL</span><div class="bar"><div class="fill" style="--value: 82%"></div></div></div>
+        <div class="skill-item"><span>HTML</span><div class="bar"><div class="fill" style="--value: 90%"></div></div></div>
+        <div class="skill-item"><span>CSS</span><div class="bar"><div class="fill" style="--value: 86%"></div></div></div>
+        <div class="skill-item"><span>MS Office</span><div class="bar"><div class="fill" style="--value: 80%"></div></div></div>
+      </div>
+      <div class="badge-row" data-aos="fade-up" data-aos-delay="160">
+        <span class="badge">Python</span>
+        <span class="badge">Java</span>
+        <span class="badge">SQL</span>
+        <span class="badge">HTML</span>
+        <span class="badge">CSS</span>
+        <span class="badge">MS Office</span>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-title" data-aos="fade-up">
+        <h3>Projects</h3>
+        <p>Selected work and practical implementation.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" data-aos="zoom-in-up">
+          <h4>Agriculture Rental Equipment Website</h4>
+          <p>
+            Designed and developed a simple web concept for renting agricultural equipment.
+            The interface was made user-friendly so farmers can access costly machinery through
+            affordable rental options.
+          </p>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+          </div>
+          <a
+            href="https://github.com/ALLANANTO"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Project
+          </a>
+        </article>
+        <article class="project-card" data-aos="zoom-in-up" data-aos-delay="120">
+          <h4>Laptop Service Website</h4>
+          <p>
+            Created a service-booking website for laptop repair and maintenance that helps users
+            raise requests quickly, track service progress, and contact support easily.
+          </p>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <a
+            href="https://github.com/ALLANANTO"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Project
+          </a>
+        </article>
+        <article class="project-card" data-aos="zoom-in-up" data-aos-delay="240">
+          <h4>AI Pic Detector Website</h4>
+          <p>
+            Built an AI-based image detection interface where users upload images and get quick
+            prediction results through a clean and responsive web UI.
+          </p>
+          <div class="tech-stack">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Python</span>
+          </div>
+          <a
+            href="https://github.com/ALLANANTO"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Project
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-title" data-aos="fade-up">
+        <h3>Internship Experience</h3>
+        <p>Hands-on training and development work.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item" data-aos="fade-left">
+          <span class="dot"></span>
+          <div class="timeline-content glass-card">
+            <h4>Python Developer Intern</h4>
+            <p class="muted">Vcodez</p>
+            <ul>
+              <li>Assisted in building Python-based applications.</li>
+              <li>Worked on data processing and debugging tasks.</li>
+              <li>Collaborated with team members to test and improve features.</li>
+              <li>Supported code writing and basic code reviews.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-title" data-aos="fade-up">
+        <h3>Education</h3>
+        <p>Academic background.</p>
+      </div>
+      <div class="edu-grid">
+        <article class="glass-card" data-aos="fade-up" data-aos-delay="80">
+          <h4>BCA</h4>
+          <p>St. Joseph's College</p>
+          <p class="muted">2022 - 2025</p>
+        </article>
+        <article class="glass-card" data-aos="fade-up" data-aos-delay="150">
+          <h4>Higher Secondary (HSC)</h4>
+          <p>Don Bosco School</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="certifications">
+      <div class="section-title" data-aos="fade-up">
+        <h3>Certifications</h3>
+        <p>Recognized training and skill validation.</p>
+      </div>
+      <div class="cert-grid">
+        <article class="glass-card" data-aos="flip-left" data-aos-delay="100">
+          <i class="fa-solid fa-certificate"></i>
+          <h4>IBM Developer Skills Network</h4>
+          <p>Python</p>
+        </article>
+        <article class="glass-card" data-aos="flip-left" data-aos-delay="160">
+          <i class="fa-solid fa-certificate"></i>
+          <h4>IBM Developer Skills Network</h4>
+          <p>Java</p>
+        </article>
+        <article class="glass-card" data-aos="flip-left" data-aos-delay="220">
+          <i class="fa-solid fa-certificate"></i>
+          <h4>IBM Developer Skills Network</h4>
+          <p>SQL</p>
+        </article>
+        <article class="glass-card" data-aos="flip-left" data-aos-delay="280">
+          <i class="fa-solid fa-certificate"></i>
+          <h4>IBM Developer Skills Network</h4>
+          <p>Web Development</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="section-title" data-aos="fade-up">
+        <h3>Contact</h3>
+        <p>Let's connect and build something meaningful.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info glass-card" data-aos="fade-right">
+          <p><i class="fa-solid fa-envelope"></i> allanato7@gmail.com</p>
+          <p><i class="fa-solid fa-phone"></i> 6379308870</p>
+          <p><i class="fa-solid fa-location-dot"></i> Chennai, India</p>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/allan-anto-aa0251358" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/ALLANANTO" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form glass-card" id="contactForm" data-aos="fade-left">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your Name" required />
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="Your Email" required />
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+          <button type="submit" class="btn btn-primary" id="sendBtn">Send Message</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> ALLAN ANTO A. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
